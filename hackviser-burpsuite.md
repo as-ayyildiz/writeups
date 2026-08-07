@@ -20,10 +20,11 @@ Sonrasında “Payloads” sekmesine geçip, payload type olarak “Simple list�
 Kali Linux’ta apt ile kurulum:
 
 **sudo apt update**
-
 **sudo apt install seclists**
 
+
 Kurulum sonrası dosya genellikle şu dizinde bulunur:
+
 
 **/usr/share/seclists/Passwords/[ilgili_wordlist_dosya_adi]**
 
